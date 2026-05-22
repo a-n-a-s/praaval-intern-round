@@ -30,6 +30,10 @@ export default function FloatingCard({
         font-semibold
         shadow-xl
         text-center
+        hover:scale-105
+        transition-all
+        duration-300
+        animate-[float_5s_ease-in-out_infinite]
 
 
         ${color}
