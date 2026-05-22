@@ -21,12 +21,11 @@ export default function FloatingCard({
   return (
     <div
       className={`
-        absolute
-        px-[2.77vw]
-        py-[1.38vw]
+        px-6 lg:px-[2.77vw]
+        py-3 lg:py-[1.38vw]
         rounded-full
         text-white
-        text-[1.66vw]
+        text-base lg:text-[1.66vw]
         font-semibold
         shadow-xl
         text-center
@@ -41,7 +40,7 @@ export default function FloatingCard({
         ${className}
       `}
     >
-      <div className="inline-flex items-center gap-[0.55vw]">
+      <div className="inline-flex items-center gap-2 lg:gap-[0.55vw]">
         {icon}
         {content}
       </div>
