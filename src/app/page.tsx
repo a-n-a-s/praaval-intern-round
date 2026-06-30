@@ -52,7 +52,7 @@ export default function Home() {
 >
   <div className="flex items-center justify-between gap-4 lg:gap-[1.6vw] px-2 lg:px-[1.6vw] w-full">
     <img
-      src="https://www.praavalegal.com/icons/flaticon-avatar.png"
+      src="https://www.kindpng.com/picc/m/78-786207_user-avatar-png-user-avatar-icon-png-transparent.png"
       className="w-10 h-10 lg:w-[2.2vw] lg:h-[2.2vw] rounded-full"
     />
 
